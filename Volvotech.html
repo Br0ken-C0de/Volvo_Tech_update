@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VTP</title>
+
+        <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Embedded CSS -->
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #283747;
+            color: white;
+            scroll-behavior: smooth;
+    }
+
+    .navbar {
+        background-color: #2c3e50 !important;
+            }
+
+    .navbar-brand, .nav-link {
+        color: white !important;
+    }
+
+    .navbar-brand:hover, .nav-link:hover {
+        color: #3F3F46 !important;
+    }
+
+    #titulo {
+        font-weight: bold;
+    }
+
+    .card {
+        background-color: #ffffff;
+        color: #000;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        transition: all 0.3s ease-in-out;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .form-control, textarea {
+        background-color: #ecf0f1;
+        border: 1px solid #bdc3c7;
+        color: #000;
+    }
+
+    .form-label {
+        color: #ecf0f1;
+    }
+
+    .social-icons img {
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .social-icons img:hover {
+        transform: scale(1.1);
+    }
+
+    footer {
+        background-color: #2c3e50;
+        color: white;
+        padding: 20px 0;
+        margin-top: 40px;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">VolvoTechPerformance</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="Volvotech.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="About2.html">About Us
+            </a></li>
+        </ul>
+    </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<header class="container text-center mt-5 pt-5">
+    <h1 id="titulo">VolvoTechPerformance</h1>
+    <h5>Since 2025</h5>
+    <img src="volvotech.jpg" alt="VolvoTechPerformance company logo featuring Volvo branding" class="img-fluid rounded shadow-sm mt-3" style="max-width: 350px;" loading="lazy">
+</header>
+
+<!-- Welcome Section -->
+<section id="welcome" class="container mt-5">
+    <p class="lead">Welcome to our website!</p>
+    <p>We are a specialized service for Volvo vehicles, offering top-quality performance and home service.</p>
+    <p>Led by Ricardo, our team is passionate about Volvo excellence.</p>
+    <p>We provide maintenance, repairs, and custom performance upgrades tailored to your needs.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="container mt-5">
+    <h2 class="text-center mb-4">Our Services</h2>
+    
+    <!-- Services Carousel -->
+    <div id="servicesCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <!-- Maintenance Slide -->
+            <div class="carousel-item active">
+                <div class="card h-100 mx-auto" style="max-width: 400px;">
+                    <img src="maintenance.jpg" class="card-img-top" alt="Volvo maintenance service including oil changes and inspections" style="height: 200px; object-fit: cover;" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">
+                            <a target="_blank" href="https://www.instagram.com/volvtechp/p/DJNOlizym1m/">Maintenance</a>
+                        </h5>
+                        <p>Keep your Volvo in top shape with preventive checkups and care.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Repairs Slide -->
+            <div class="carousel-item">
+                <div class="card h-100 mx-auto" style="max-width: 400px;">
+                    <img src="repairs.jpg" class="card-img-top" alt="Volvo repair service with diagnostic tools and parts" style="height: 200px; object-fit: cover;" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">
+                            <a target="_blank" href="https://www.instagram.com/volvtechp/p/DJ4gVa-uu_v/">Repairs</a>
+                        </h5>
+                        <p>Expert mechanical and electrical diagnostics and repairs.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Performance Upgrades Slide -->
+            <div class="carousel-item">
+                <div class="card h-100 mx-auto" style="max-width: 400px;">
+                    <img src="performance.jpg" class="card-img-top" alt="Volvo performance upgrade with turbo and exhaust modifications" style="height: 200px; object-fit: cover;" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Performance Upgrades</h5>
+                        <p>Boost your Volvo's power and responsiveness with our custom solutions.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Full Services Slide -->
+            <div class="carousel-item">
+                <div class="card h-100 mx-auto" style="max-width: 400px;">
+                    <img src="full-services.jpg" class="card-img-top" alt="Comprehensive Volvo full service including maintenance and repairs" style="height: 200px; object-fit: cover;" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">
+                            <a href="https://www.instagram.com/volvtechp/p/DJNFb7-yl4X/" target="_blank">Full Services</a>
+                        </h5>
+                        <p>Comprehensive attention for everything your Volvo may need.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container mt-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+        <p class="text-center">Get in touch for questions or appointments!</p>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+        
+        <!-- Google Forms integration -->
+            <form action="https://forms.gle/wVfKHjueHNdj4FU76" method="get" target="_blank">
+                <button type="submit" class="btn btn-warning w-100 text-dark">Send Message</button>
+            </form> 
+        </div>
+            <div class="mt-4 text-center">
+                <p>Also, call us: <a href="tel:+50687250892" class="btn btn-outline-light"><i class="bi bi-telephone"></i> +506 8725 0892</a> or <a href="tel:+50685624219" class="btn btn-outline-light"><i class="bi bi-telephone"></i> +506 8562 4219</a></p>
+                    <p>Or connect with us:</p>
+                        <div class="social-icons d-flex justify-content-center gap-4">
+                            <a href="https://www.instagram.com/volvtechp/" target="_blank">
+                                <img src="Instagram_logo_2016.svg.jpg" width="50" alt="Instagram">
+                            </a>
+                            <a href="https://wa.me/50687250892" target="_blank">
+                                <img src="WhatsApp.svg.jpg" width="50" alt="WhatsApp">
+                            </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+    <p>&copy; 2025 VolvoTechPerformance. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</body>
+</html>    
+</section>

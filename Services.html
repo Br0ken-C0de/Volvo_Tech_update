@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | VTP</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body { 
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #283747;
+            color: white;
+            padding-top: 80px;
+            scroll-behavior: smooth;
+        }
+        .navbar {
+            background-color: #2c3e50 !important;
+        }   
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .navbar-brand:hover, .nav-link:hover {
+            color: #3F3F46 !important;
+        }
+
+        /* Pricing Station */
+
+        #pricing h2{
+            font-weight: bold;      
+        }
+
+        #pricing p {
+            color: bisque;
+        }
+
+        #pricing .card {
+            background-color: #ffffff;
+            color: #000;
+            border: none;
+            border-radius: 12px;
+        }
+
+        #pricing .card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        #pricing h3 {
+            font-weight: bold;
+        }
+
+        #pricing ul{
+            padding-left: 0%;
+        }
+
+        #pricing ul li {
+            list-style-type: none;
+            padding: 8px 0;
+        }
+
+        .btn-outline-dark {
+            border-color: #2c3e50;
+            color: #2c3e50;
+        }
+
+        .btn-outline-dark:hover {
+            background-color: #2c3e50;
+            color: white;
+            border-color: #2c3e50;
+        }
+
+        .btn-warning {
+            background-color: #f1c40f;
+            border: none;
+        }
+
+        .btn-warning:hover {
+            background-color: #d4ac0d;
+        }
+
+        /* Modal */
+
+        .modal-content {
+            border-radius: 10;
+        }
+
+        .modal-header {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .btn-success {
+            background-color: #25d366;
+            border: none;
+        }
+
+        .btn-success:hover {
+            background-color: #1ebe5d;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">VolvoTechPerformance</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#pricing">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li><!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">VolvoTechPerformance</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#pricing">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- PRICING -->
+<section id="pricing" class="container mt-5">
+    <h2 class="text-center mb-3">Choose Your Service</h2>
+    <p class="text-center mb-5">
+        Volvo-only expertise · Transparent pricing · Home service available
+    </p>
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- BASIC -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold">Basic Maintenance</h5>
+                    <p class="text-muted">Routine inspection</p>
+
+                    <h3 class="my-3">$99</h3>
+
+                    <ul class="text-start mb-4">
+                        <li>✔ Diagnostic scan</li>
+                        <li>✔ Brake inspection</li>
+                        <li>✔ Safety check</li>
+                    </ul>
+
+                    <button class="btn btn-outline-dark w-100"
+                            data-bs-toggle="modal"
+                            data-bs-target="#purchaseModal"
+                            data-service="Basic Maintenance">
+                        Book via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FULL SERVICE -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center border-warning">
+                <div class="card-body p-4">
+                    <span class="badge bg-warning text-dark mb-2">Most Popular</span>
+
+                    <h5 class="fw-bold mt-2">Full Volvo Service</h5>
+                    <p class="text-muted">Complete care</p>
+
+                    <h3 class="my-3">$199</h3>
+
+                    <ul class="text-start mb-4">
+                        <li>✔ Full diagnostics</li>
+                        <li>✔ Oil & filter change</li>
+                        <li>✔ Brake & suspension check</li>
+                        <li>✔ Safety systems review</li>
+                    </ul>
+
+                    <button class="btn btn-warning w-100 fw-bold"
+                            data-bs-toggle="modal"
+                            data-bs-target="#purchaseModal"
+                            data-service="Full Volvo Service">
+                        Purchase Now
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERFORMANCE -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold">Performance Upgrade</h5>
+                    <p class="text-muted">Custom solutions</p>
+
+                    <h3 class="my-3">Custom</h3>
+
+                    <ul class="text-start mb-4">
+                        <li>✔ Performance diagnostics</li>
+                        <li>✔ Custom tuning</li>
+                        <li>✔ Expert consultation</li>
+                    </ul>
+
+                    <button class="btn btn-outline-dark w-100"
+                            data-bs-toggle="modal"
+                            data-bs-target="#purchaseModal"
+                            data-service="Performance Upgrade">
+                        Request Quote
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="purchaseModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Confirm Service</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    You are about to request:
+                    <strong id="selectedService"></strong>
+                </p>
+                <p>
+                    Our team will contact you via WhatsApp to confirm details.
+                </p>
+            </div>
+            <div class="modal-footer">
+                <a id="whatsappLink" target="_blank" class="btn btn-success w-100">
+                    Continue on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 VolvoTechPerformance. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    const modal = document.getElementById('purchaseModal');
+    const serviceText = document.getElementById('selectedService');
+    const whatsappLink = document.getElementById('whatsappLink');
+
+    modal.addEventListener('show.bs.modal', function (event) {
+        const button = event.relatedTarget;
+        const service = button.getAttribute('data-service');
+
+        serviceText.textContent = service;
+
+        const message = encodeURIComponent(
+            `Hello, I am interested in the ${service} service for my Volvo.`
+        );
+
+        whatsappLink.href = `https://wa.me/50687250892?text=${message}`;
+    });
+</script>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- PRICING -->
+<section id="pricing" class="container mt-5">
+    <h2 class="text-center mb-3">Choose Your Service</h2>
+    <p class="text-center mb-5">
+        Volvo-only expertise · Transparent pricing · Home service available
+    </p>
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- BASIC -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold">Basic Maintenance</h5>
+                    <p class="text-muted">Routine inspection</p>
+
+                    <h3 class="my-3">$99</h3>
+
+                    <ul class="text-start mb-4">
+                        <li>✔ Diagnostic scan</li>
+                        <li>✔ Brake inspection</li>
+                        <li>✔ Safety check</li>
+                    </ul>
+
+                    <button class="btn btn-outline-dark w-100"
+                            data-bs-toggle="modal"
+                            data-bs-target="#purchaseModal"
+                            data-service="Basic Maintenance">
+                        Book via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FULL SERVICE -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center border-warning">
+                <div class="card-body p-4">
+                    <span class="badge bg-warning text-dark mb-2">Most Popular</span>
+
+                    <h5 class="fw-bold mt-2">Full Volvo Service</h5>
+                    <p class="text-muted">Complete care</p>
+
+                    <h3 class="my-3">$199</h3>
+
+                    <ul class="text-start mb-4">
+                        <li>✔ Full diagnostics</li>
+                        <li>✔ Oil & filter change</li>
+                        <li>✔ Brake & suspension check</li>
+                        <li>✔ Safety systems review</li>
+                    </ul>
+
+                    <button class="btn btn-warning w-100 fw-bold"
+                            data-bs-toggle="modal"
+                            data-bs-target="#purchaseModal"
+                            data-service="Full Volvo Service">
+                        Purchase Now
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERFORMANCE -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold">Performance Upgrade</h5>
+                    <p class="text-muted">Custom solutions</p>
+
+                    <h3 class="my-3">Custom</h3>
+
+                    <ul class="text-start mb-4">
+                        <li>✔ Performance diagnostics</li>
+                        <li>✔ Custom tuning</li>
+                        <li>✔ Expert consultation</li>
+                    </ul>
+
+                    <button class="btn btn-outline-dark w-100"
+                            data-bs-toggle="modal"
+                            data-bs-target="#purchaseModal"
+                            data-service="Performance Upgrade">
+                        Request Quote
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="purchaseModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Confirm Service</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>
+                    You are about to request:
+                    <strong id="selectedService"></strong>
+                </p>
+                <p>
+                    Our team will contact you via WhatsApp to confirm details.
+                </p>
+            </div>
+            <div class="modal-footer">
+                <a id="whatsappLink" target="_blank" class="btn btn-success w-100">
+                    Continue on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 VolvoTechPerformance. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    const modal = document.getElementById('purchaseModal');
+    const serviceText = document.getElementById('selectedService');
+    const whatsappLink = document.getElementById('whatsappLink');
+
+    modal.addEventListener('show.bs.modal', function (event) {
+        const button = event.relatedTarget;
+        const service = button.getAttribute('data-service');
+
+        serviceText.textContent = service;
+
+        const message = encodeURIComponent(
+            `Hello, I am interested in the ${service} service for my Volvo.`
+        );
+
+        whatsappLink.href = `https://wa.me/50687250892?text=${message}`;
+    });
+</script>
+</body>
+</html>
